@@ -12,13 +12,9 @@ working and studying in bioinformatics, statistics and machine learning.
 - [Sample size, power and effect size revisited: simplified and practical approaches 
 in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7745163/)
 
-### Regression
-- [Linear Regression](link)
-- [Logistic Regression](link)
 
-- ### Mixed Effects Modeling
+### Mixed Effects Modeling
 - [An Introduction to Hierarchical Modeling](https://mfviz.com/hierarchical-models/)
-- [Statistical Power and Sample Size](link)
 
 ---
 
@@ -34,7 +30,7 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 
 ### Differential Expression Analysis
 #### General
--[A guide to creating design matrices for gene expression experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC7873980/)
+- [A guide to creating design matrices for gene expression experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC7873980/)
 
 #### RNA-seq
 - [RNA-seq analysis is easy as 1-2-3 with limma, Glimma and edgeR](https://pmc.ncbi.nlm.nih.gov/articles/PMC4937821/)
