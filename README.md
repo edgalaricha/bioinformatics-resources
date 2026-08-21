@@ -36,7 +36,7 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 - [RNA-seq analysis is easy as 1-2-3 with limma, Glimma and edgeR](https://pmc.ncbi.nlm.nih.gov/articles/PMC4937821/)
 
 #### Affymetrix
--[An end to end workflow for differential gene expression using Affymetrix microarrays](https://pmc.ncbi.nlm.nih.gov/articles/PMC6063319/)
+- [An end to end workflow for differential gene expression using Affymetrix microarrays](https://pmc.ncbi.nlm.nih.gov/articles/PMC6063319/)
 
 ### Functional Enrichment
 - [Biomedical Knowledge Mining using GOSemSim and clusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/)
