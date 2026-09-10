@@ -23,6 +23,7 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 ### General
 - [Hands-On Machine Learning with R](https://bradleyboehmke.github.io/HOML/)
 - [How to avoid machine learning pitfalls a guide for academic researchers](https://arxiv.org/pdf/2108.02497)
+- [Machine Learning with R](https://www.datanovia.com/learn/machine-learning/)
 
 ---
 
