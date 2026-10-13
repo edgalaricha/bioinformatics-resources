@@ -41,3 +41,6 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 
 ### Functional Enrichment
 - [Biomedical Knowledge Mining using GOSemSim and clusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/)
+
+## ☝️🤓 Tips 
+- In RNA-seq from female donors, XIST should be high and Y-chromosome genes like RPS4Y1 and DDX3Y should sit near zero. If that pattern flips, check your sample labels first.
