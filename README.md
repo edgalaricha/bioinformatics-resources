@@ -3,6 +3,9 @@
 A curated collection of resources that I have found useful while
 working and studying in bioinformatics, statistics and machine learning.
 
+A good map doesn't tell you where to go. It makes more journeys possible.
+I think scientific knowledge works similarly. Every statistical method you understand, every biological mechanism you investigate, and every assumption you learn to question expands the territory you can explore independently.
+
 ## 📊 Statistics
 
 ### General
