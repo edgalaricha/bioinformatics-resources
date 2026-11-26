@@ -6,6 +6,9 @@ working and studying in bioinformatics, statistics and machine learning.
 A good map doesn't tell you where to go. It makes more journeys possible.
 I think scientific knowledge works similarly. Every statistical method you understand, every biological mechanism you investigate, and every assumption you learn to question expands the territory you can explore independently.
 
+## 🦠 Biology
+- [Introduction to Genomics for Engineers](https://learngenomics.dev/)
+
 ## 📊 Statistics
 
 ### General
@@ -44,6 +47,9 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 
 ### Functional Enrichment
 - [Biomedical Knowledge Mining using GOSemSim and clusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/)
+
+### Transcription Factors
+- [Transcription factor activity inference in bulk RNA-seq](https://saezlab.github.io/decoupleR/articles/tf_bk.html)
 
 ## ☝️🤓 Tips 
 - In RNA-seq from female donors, XIST should be high and Y-chromosome genes like RPS4Y1 and DDX3Y should sit near zero. If that pattern flips, check your sample labels first.
