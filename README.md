@@ -39,6 +39,9 @@ in pre-clinical, clinical and laboratory studies](https://pmc.ncbi.nlm.nih.gov/a
 #### General
 - [A guide to creating design matrices for gene expression experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC7873980/)
 
+### Proteomics
+- [A Bioconductor workflow for processing, evaluating, and interpreting expression proteomics data](https://f1000research.com/articles/12-1402/v2)
+
 #### RNA-seq
 - [RNA-seq analysis is easy as 1-2-3 with limma, Glimma and edgeR](https://pmc.ncbi.nlm.nih.gov/articles/PMC4937821/)
 
